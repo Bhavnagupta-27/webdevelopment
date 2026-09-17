@@ -1,0 +1,46 @@
+
+    .p1{
+      color: rgb(16, 46, 137);
+      font-size: 25px;
+    }
+    .p1:hover{
+      color: chocolate;
+    }
+    .p2{
+      font-weight: bolder;
+      font-size:40px;
+    }
+    .p3{
+      font-weight: bold;
+      font-size: 25px;
+      color: rgb(0, 118, 0);
+    }
+    .p4{
+      font-size: 25px;
+    }
+    .button1{
+      background-color: rgb(255, 216, 20);
+      border-radius: 25px;
+      border:none;
+      height:40px;
+      width:150px;
+      font-size: 20px;
+     transition: opacity 0.30s;
+    }
+    .button1:active{
+      opacity: 0.5;
+    }
+    .button2{
+      background-color: rgb(255, 164, 28);
+      border-radius: 25px;
+      border:none;
+      height:40px;
+      width:150px;
+      font-size: 20px;
+      margin-left: 8px;
+      transition: opacity 0.30s;
+    }
+    .button2:active{
+      opacity:0.5 ;
+    }
+  
