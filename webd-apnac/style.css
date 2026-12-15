@@ -1,0 +1,19 @@
+#firstdiv{
+  background-color: aqua;
+}
+button{
+  background-color: greenyellow;
+}
+#one{
+  font-size: 25px;
+}
+#two{
+  font-size: 10px;
+}
+*{
+  font-family: 'Times New Roman', Times, serif;
+}
+h1{
+  text-align: center;
+  text-transform: capitalize;
+}
